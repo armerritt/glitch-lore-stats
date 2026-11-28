@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:55:02.917Z",
+ "updated": "2026-11-28T22:48:39.619Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
@@ -7,19 +7,29 @@
   "subscribers": 10
  },
  "totals": {
-  "views": 7253,
-  "likes": 208,
+  "views": 7558,
+  "likes": 216,
   "comments": 1,
-  "videos": 10
+  "videos": 11
  },
  "videos": [
+  {
+   "id": "HzC71c0aRl0",
+   "title": "Melee's wavedash: glitch or feature? Neither",
+   "published": "2026-11-28T20:00:28Z",
+   "thumb": "https://i.ytimg.com/vi/HzC71c0aRl0/mqdefault.jpg",
+   "duration": "PT57S",
+   "views": 303,
+   "likes": 8,
+   "comments": 0
+  },
   {
    "id": "siRwcqPft9I",
    "title": "Team Fortress's Spy started as a bug",
    "published": "2026-11-27T20:00:27Z",
    "thumb": "https://i.ytimg.com/vi/siRwcqPft9I/mqdefault.jpg",
    "duration": "PT47S",
-   "views": 1109,
+   "views": 1106,
    "likes": 25,
    "comments": 0
   },
@@ -29,7 +39,7 @@
    "published": "2026-11-26T20:00:16Z",
    "thumb": "https://i.ytimg.com/vi/YTKdDwNQBMM/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 173,
+   "views": 178,
    "likes": 3,
    "comments": 0
   },
