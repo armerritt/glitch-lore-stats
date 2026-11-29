@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:25:30.740Z",
+ "updated": "2026-11-29T21:46:24.244Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
@@ -7,20 +7,30 @@
   "subscribers": 11
  },
  "totals": {
-  "views": 7878,
-  "likes": 220,
+  "views": 8035,
+  "likes": 224,
   "comments": 1,
-  "videos": 11
+  "videos": 12
  },
  "videos": [
+  {
+   "id": "CvrGzNencPQ",
+   "title": "The Quake bug whose fix felt too bad to ship",
+   "published": "2026-11-29T20:00:11Z",
+   "thumb": "https://i.ytimg.com/vi/CvrGzNencPQ/mqdefault.jpg",
+   "duration": "PT59S",
+   "views": 130,
+   "likes": 2,
+   "comments": 0
+  },
   {
    "id": "HzC71c0aRl0",
    "title": "Melee's wavedash: glitch or feature? Neither",
    "published": "2026-11-28T20:00:28Z",
    "thumb": "https://i.ytimg.com/vi/HzC71c0aRl0/mqdefault.jpg",
    "duration": "PT57S",
-   "views": 500,
-   "likes": 9,
+   "views": 526,
+   "likes": 11,
    "comments": 0
   },
   {
@@ -39,7 +49,7 @@
    "published": "2026-11-26T20:00:16Z",
    "thumb": "https://i.ytimg.com/vi/YTKdDwNQBMM/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 179,
+   "views": 180,
    "likes": 3,
    "comments": 0
   },
