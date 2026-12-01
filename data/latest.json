@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:29:23.891Z",
+ "updated": "2026-12-01T06:54:12.165Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
@@ -7,20 +7,30 @@
   "subscribers": 11
  },
  "totals": {
-  "views": 8207,
-  "likes": 225,
+  "views": 8704,
+  "likes": 238,
   "comments": 1,
-  "videos": 12
+  "videos": 13
  },
  "videos": [
+  {
+   "id": "hdCrWMBgZp4",
+   "title": "The bug the programmer wasn't sure he wanted to fix",
+   "published": "2026-11-30T20:00:28Z",
+   "thumb": "https://i.ytimg.com/vi/hdCrWMBgZp4/mqdefault.jpg",
+   "duration": "PT53S",
+   "views": 450,
+   "likes": 12,
+   "comments": 0
+  },
   {
    "id": "CvrGzNencPQ",
    "title": "The Quake bug whose fix felt too bad to ship",
    "published": "2026-11-29T20:00:11Z",
    "thumb": "https://i.ytimg.com/vi/CvrGzNencPQ/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 197,
-   "likes": 2,
+   "views": 206,
+   "likes": 3,
    "comments": 0
   },
   {
@@ -29,7 +39,7 @@
    "published": "2026-11-28T20:00:28Z",
    "thumb": "https://i.ytimg.com/vi/HzC71c0aRl0/mqdefault.jpg",
    "duration": "PT57S",
-   "views": 626,
+   "views": 663,
    "likes": 12,
    "comments": 0
   },
@@ -39,7 +49,7 @@
    "published": "2026-11-27T20:00:27Z",
    "thumb": "https://i.ytimg.com/vi/siRwcqPft9I/mqdefault.jpg",
    "duration": "PT47S",
-   "views": 1226,
+   "views": 1225,
    "likes": 28,
    "comments": 0
   },
@@ -59,7 +69,7 @@
    "published": "2026-11-24T20:00:29Z",
    "thumb": "https://i.ytimg.com/vi/UNGbiUjywf4/mqdefault.jpg",
    "duration": "PT57S",
-   "views": 403,
+   "views": 405,
    "likes": 4,
    "comments": 0
   },
