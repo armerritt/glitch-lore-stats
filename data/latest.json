@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:54:12.165Z",
+ "updated": "2026-12-02T04:31:13.750Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
@@ -7,21 +7,31 @@
   "subscribers": 11
  },
  "totals": {
-  "views": 8704,
-  "likes": 238,
-  "comments": 1,
-  "videos": 13
+  "views": 8913,
+  "likes": 240,
+  "comments": 2,
+  "videos": 14
  },
  "videos": [
+  {
+   "id": "8m3GdHtbq1s",
+   "title": "The secret Mario level nobody built",
+   "published": "2026-12-01T20:00:38Z",
+   "thumb": "https://i.ytimg.com/vi/8m3GdHtbq1s/mqdefault.jpg",
+   "duration": "PT53S",
+   "views": 113,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "hdCrWMBgZp4",
    "title": "The bug the programmer wasn't sure he wanted to fix",
    "published": "2026-11-30T20:00:28Z",
    "thumb": "https://i.ytimg.com/vi/hdCrWMBgZp4/mqdefault.jpg",
    "duration": "PT53S",
-   "views": 450,
-   "likes": 12,
-   "comments": 0
+   "views": 492,
+   "likes": 14,
+   "comments": 1
   },
   {
    "id": "CvrGzNencPQ",
@@ -29,7 +39,7 @@
    "published": "2026-11-29T20:00:11Z",
    "thumb": "https://i.ytimg.com/vi/CvrGzNencPQ/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 206,
+   "views": 253,
    "likes": 3,
    "comments": 0
   },
@@ -59,7 +69,7 @@
    "published": "2026-11-26T20:00:16Z",
    "thumb": "https://i.ytimg.com/vi/YTKdDwNQBMM/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 180,
+   "views": 187,
    "likes": 3,
    "comments": 0
   },
