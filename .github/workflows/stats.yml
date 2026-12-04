@@ -1,7 +1,7 @@
 name: Refresh stats
 on:
   schedule:
-    - cron: "17 * * * *"   # hourly, off the top of the hour
+    - cron: "7,37 * * * *"   # twice an hour; GitHub skips many scheduled runs, so ask more often
   workflow_dispatch:
 permissions:
   contents: write
