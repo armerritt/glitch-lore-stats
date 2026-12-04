@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:21:09.177Z",
+ "updated": "2026-12-04T23:28:29.386Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
@@ -7,19 +7,29 @@
   "subscribers": 11
  },
  "totals": {
-  "views": 9473,
-  "likes": 250,
-  "comments": 2,
-  "videos": 16
+  "views": 10202,
+  "likes": 275,
+  "comments": 3,
+  "videos": 17
  },
  "videos": [
+  {
+   "id": "IEe7yGHQqac",
+   "title": "The Hades II bug that got its own voice lines",
+   "published": "2026-12-04T20:00:40Z",
+   "thumb": "https://i.ytimg.com/vi/IEe7yGHQqac/mqdefault.jpg",
+   "duration": "PT1M1S",
+   "views": 680,
+   "likes": 24,
+   "comments": 1
+  },
   {
    "id": "9_tDAqXPjpg",
    "title": "The Zelda remake that kept its bugs on purpose",
    "published": "2026-12-03T20:00:12Z",
    "thumb": "https://i.ytimg.com/vi/9_tDAqXPjpg/mqdefault.jpg",
    "duration": "PT55S",
-   "views": 172,
+   "views": 191,
    "likes": 2,
    "comments": 0
   },
@@ -29,8 +39,8 @@
    "published": "2026-12-02T20:00:32Z",
    "thumb": "https://i.ytimg.com/vi/bWOSeONnzEA/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 108,
-   "likes": 4,
+   "views": 137,
+   "likes": 5,
    "comments": 0
   },
   {
@@ -59,7 +69,7 @@
    "published": "2026-11-29T20:00:11Z",
    "thumb": "https://i.ytimg.com/vi/CvrGzNencPQ/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 257,
+   "views": 258,
    "likes": 3,
    "comments": 0
   },
