@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:59:14.704Z",
+ "updated": "2026-12-08T01:48:29.401Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
@@ -7,20 +7,30 @@
   "subscribers": 12
  },
  "totals": {
-  "views": 12223,
-  "likes": 297,
+  "views": 12427,
+  "likes": 299,
   "comments": 3,
-  "videos": 19
+  "videos": 20
  },
  "videos": [
+  {
+   "id": "dKNshjsCpt8",
+   "title": "Is the Fallout 3 train really a hat?",
+   "published": "2026-12-07T20:00:05Z",
+   "thumb": "https://i.ytimg.com/vi/dKNshjsCpt8/mqdefault.jpg",
+   "duration": "PT52S",
+   "views": 108,
+   "likes": 1,
+   "comments": 0
+  },
   {
    "id": "ezXroc8EQiY",
    "title": "Diablo's lead programmer voted no. What changed?",
    "published": "2026-12-06T20:00:36Z",
    "thumb": "https://i.ytimg.com/vi/ezXroc8EQiY/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 405,
-   "likes": 7,
+   "views": 491,
+   "likes": 8,
    "comments": 0
   },
   {
@@ -29,7 +39,7 @@
    "published": "2026-12-05T20:00:22Z",
    "thumb": "https://i.ytimg.com/vi/O-XvAbLesvs/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 1106,
+   "views": 1108,
    "likes": 15,
    "comments": 0
   },
@@ -39,7 +49,7 @@
    "published": "2026-12-04T20:00:40Z",
    "thumb": "https://i.ytimg.com/vi/IEe7yGHQqac/mqdefault.jpg",
    "duration": "PT1M1S",
-   "views": 1114,
+   "views": 1122,
    "likes": 24,
    "comments": 1
   },
