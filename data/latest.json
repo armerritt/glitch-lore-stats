@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:08:43.527Z",
+ "updated": "2026-12-14T10:10:19.615Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
@@ -7,8 +7,8 @@
   "subscribers": 12
  },
  "totals": {
-  "views": 16012,
-  "likes": 357,
+  "views": 16130,
+  "likes": 358,
   "comments": 3,
   "videos": 26
  },
@@ -19,8 +19,8 @@
    "published": "2026-12-13T20:00:23Z",
    "thumb": "https://i.ytimg.com/vi/bygcWCQvk0I/mqdefault.jpg",
    "duration": "PT1M",
-   "views": 80,
-   "likes": 0,
+   "views": 139,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -29,7 +29,7 @@
    "published": "2026-12-12T20:00:29Z",
    "thumb": "https://i.ytimg.com/vi/4ja6GPgqMhc/mqdefault.jpg",
    "duration": "PT50S",
-   "views": 734,
+   "views": 791,
    "likes": 5,
    "comments": 0
   },
@@ -109,7 +109,7 @@
    "published": "2026-12-04T20:00:40Z",
    "thumb": "https://i.ytimg.com/vi/IEe7yGHQqac/mqdefault.jpg",
    "duration": "PT1M1S",
-   "views": 1138,
+   "views": 1140,
    "likes": 24,
    "comments": 1
   },
