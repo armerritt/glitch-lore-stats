@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:10:19.615Z",
+ "updated": "2026-12-15T07:55:05.626Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
@@ -7,19 +7,29 @@
   "subscribers": 12
  },
  "totals": {
-  "views": 16130,
-  "likes": 358,
+  "views": 16431,
+  "likes": 359,
   "comments": 3,
-  "videos": 26
+  "videos": 27
  },
  "videos": [
+  {
+   "id": "7lGDHWRzPFE",
+   "title": "Mario couldn't jump at first. So why can he now?",
+   "published": "2026-12-14T20:00:18Z",
+   "thumb": "https://i.ytimg.com/vi/7lGDHWRzPFE/mqdefault.jpg",
+   "duration": "PT57S",
+   "views": 185,
+   "likes": 1,
+   "comments": 0
+  },
   {
    "id": "bygcWCQvk0I",
    "title": "Ms. Pac-Man began as a hack. How did it go official?",
    "published": "2026-12-13T20:00:23Z",
    "thumb": "https://i.ytimg.com/vi/bygcWCQvk0I/mqdefault.jpg",
    "duration": "PT1M",
-   "views": 139,
+   "views": 195,
    "likes": 1,
    "comments": 0
   },
@@ -29,7 +39,7 @@
    "published": "2026-12-12T20:00:29Z",
    "thumb": "https://i.ytimg.com/vi/4ja6GPgqMhc/mqdefault.jpg",
    "duration": "PT50S",
-   "views": 791,
+   "views": 846,
    "likes": 5,
    "comments": 0
   },
@@ -99,7 +109,7 @@
    "published": "2026-12-05T20:00:22Z",
    "thumb": "https://i.ytimg.com/vi/O-XvAbLesvs/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 1113,
+   "views": 1116,
    "likes": 15,
    "comments": 0
   },
@@ -189,7 +199,7 @@
    "published": "2026-11-26T20:00:16Z",
    "thumb": "https://i.ytimg.com/vi/YTKdDwNQBMM/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 193,
+   "views": 194,
    "likes": 3,
    "comments": 0
   },
@@ -249,7 +259,7 @@
    "published": "2026-11-17T20:00:10Z",
    "thumb": "https://i.ytimg.com/vi/CCf4xPgroZQ/mqdefault.jpg",
    "duration": "PT55S",
-   "views": 1367,
+   "views": 1368,
    "likes": 25,
    "comments": 0
   },
