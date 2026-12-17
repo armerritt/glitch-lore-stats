@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:52:08.428Z",
+ "updated": "2026-12-17T21:06:09.457Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
@@ -7,19 +7,29 @@
   "subscribers": 13
  },
  "totals": {
-  "views": 17946,
+  "views": 17959,
   "likes": 389,
   "comments": 3,
-  "videos": 29
+  "videos": 30
  },
  "videos": [
+  {
+   "id": "5ncEsj1ltxU",
+   "title": "Pong's paddles never reached the top. A mistake?",
+   "published": "2026-12-17T20:00:17Z",
+   "thumb": "https://i.ytimg.com/vi/5ncEsj1ltxU/mqdefault.jpg",
+   "duration": "PT51S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "VzKgUEWFaog",
    "title": "Silent Hill's fog was a workaround. Did it work?",
    "published": "2026-12-16T20:00:01Z",
    "thumb": "https://i.ytimg.com/vi/VzKgUEWFaog/mqdefault.jpg",
    "duration": "PT53S",
-   "views": 463,
+   "views": 472,
    "likes": 6,
    "comments": 0
   },
@@ -29,7 +39,7 @@
    "published": "2026-12-15T20:00:01Z",
    "thumb": "https://i.ytimg.com/vi/MqWkJg3kimI/mqdefault.jpg",
    "duration": "PT56S",
-   "views": 924,
+   "views": 929,
    "likes": 21,
    "comments": 0
   },
@@ -39,7 +49,7 @@
    "published": "2026-12-14T20:00:18Z",
    "thumb": "https://i.ytimg.com/vi/7lGDHWRzPFE/mqdefault.jpg",
    "duration": "PT57S",
-   "views": 278,
+   "views": 277,
    "likes": 3,
    "comments": 0
   },
