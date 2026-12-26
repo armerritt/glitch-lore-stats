@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26T19:22:31.767Z",
+ "updated": "2026-12-26T22:58:32.293Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
   "url": "https://www.youtube.com/channel/UC6nhwZHGF1mn0Xar1Lgg6hQ",
-  "subscribers": 15
+  "subscribers": 16
  },
  "totals": {
-  "views": 22066,
-  "likes": 434,
-  "comments": 5,
+  "views": 22195,
+  "likes": 439,
+  "comments": 6,
   "videos": 35
  },
  "videos": [
@@ -19,9 +19,9 @@
    "published": "2026-12-26T17:03:28Z",
    "thumb": "https://i.ytimg.com/vi/TuCxFm13UF4/mqdefault.jpg",
    "duration": "PT1M27S",
-   "views": 124,
-   "likes": 6,
-   "comments": 2
+   "views": 252,
+   "likes": 11,
+   "comments": 3
   },
   {
    "id": "HeHXXeQfuW0",
@@ -279,7 +279,7 @@
    "published": "2026-11-26T20:00:16Z",
    "thumb": "https://i.ytimg.com/vi/YTKdDwNQBMM/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 195,
+   "views": 196,
    "likes": 3,
    "comments": 0
   },
