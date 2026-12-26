@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:50:32.274Z",
+ "updated": "2026-12-26T19:22:31.767Z",
  "channel": {
   "title": "Glitch Lore",
   "handle": "@glitchlore-j3z",
@@ -7,12 +7,22 @@
   "subscribers": 15
  },
  "totals": {
-  "views": 21941,
-  "likes": 427,
-  "comments": 3,
-  "videos": 34
+  "views": 22066,
+  "likes": 434,
+  "comments": 5,
+  "videos": 35
  },
  "videos": [
+  {
+   "id": "TuCxFm13UF4",
+   "title": "I guarded a village all night for one carrot",
+   "published": "2026-12-26T17:03:28Z",
+   "thumb": "https://i.ytimg.com/vi/TuCxFm13UF4/mqdefault.jpg",
+   "duration": "PT1M27S",
+   "views": 124,
+   "likes": 6,
+   "comments": 2
+  },
   {
    "id": "HeHXXeQfuW0",
    "title": "Metal Gear was ordered as a combat game. So why hide?",
@@ -289,8 +299,8 @@
    "published": "2026-11-22T20:00:01Z",
    "thumb": "https://i.ytimg.com/vi/Fm3V5yBCWyc/mqdefault.jpg",
    "duration": "PT55S",
-   "views": 952,
-   "likes": 39,
+   "views": 953,
+   "likes": 40,
    "comments": 0
   },
   {
