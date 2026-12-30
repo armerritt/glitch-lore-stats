@@ -1,26 +1,36 @@
 {
- "updated": "2026-12-30T03:41:29.617Z",
+ "updated": "2026-12-30T11:44:23.910Z",
  "channel": {
   "title": "Axidently",
   "handle": "@axidently",
   "url": "https://www.youtube.com/channel/UC6nhwZHGF1mn0Xar1Lgg6hQ",
-  "subscribers": 21
+  "subscribers": 22
  },
  "totals": {
-  "views": 28706,
-  "likes": 508,
+  "views": 30055,
+  "likes": 520,
   "comments": 17,
-  "videos": 40
+  "videos": 41
  },
  "videos": [
+  {
+   "id": "hPmTE_3ApaA",
+   "title": "I Yelled ROPE. He Dropped SOAP.",
+   "published": "2026-12-30T05:45:33Z",
+   "thumb": "https://i.ytimg.com/vi/hPmTE_3ApaA/mqdefault.jpg",
+   "duration": "PT33S",
+   "views": 1328,
+   "likes": 13,
+   "comments": 0
+  },
   {
    "id": "9gy0NkuZW9c",
    "title": "Falling With No Parachute 😱",
    "published": "2026-12-29T22:05:11Z",
    "thumb": "https://i.ytimg.com/vi/9gy0NkuZW9c/mqdefault.jpg",
    "duration": "PT55S",
-   "views": 1237,
-   "likes": 16,
+   "views": 1254,
+   "likes": 15,
    "comments": 1
   },
   {
@@ -49,7 +59,7 @@
    "published": "2026-12-27T07:13:14Z",
    "thumb": "https://i.ytimg.com/vi/3LXBTG1EDPs/mqdefault.jpg",
    "duration": "PT50S",
-   "views": 1168,
+   "views": 1170,
    "likes": 18,
    "comments": 6
   },
@@ -139,7 +149,7 @@
    "published": "2026-12-15T20:00:01Z",
    "thumb": "https://i.ytimg.com/vi/MqWkJg3kimI/mqdefault.jpg",
    "duration": "PT56S",
-   "views": 955,
+   "views": 956,
    "likes": 21,
    "comments": 0
   },
@@ -159,7 +169,7 @@
    "published": "2026-12-13T20:00:23Z",
    "thumb": "https://i.ytimg.com/vi/bygcWCQvk0I/mqdefault.jpg",
    "duration": "PT1M",
-   "views": 241,
+   "views": 242,
    "likes": 3,
    "comments": 0
   },
