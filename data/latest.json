@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:44:23.910Z",
+ "updated": "2026-12-30T19:23:28.428Z",
  "channel": {
   "title": "Axidently",
   "handle": "@axidently",
@@ -7,9 +7,9 @@
   "subscribers": 22
  },
  "totals": {
-  "views": 30055,
-  "likes": 520,
-  "comments": 17,
+  "views": 30105,
+  "likes": 521,
+  "comments": 18,
   "videos": 41
  },
  "videos": [
@@ -19,9 +19,9 @@
    "published": "2026-12-30T05:45:33Z",
    "thumb": "https://i.ytimg.com/vi/hPmTE_3ApaA/mqdefault.jpg",
    "duration": "PT33S",
-   "views": 1328,
-   "likes": 13,
-   "comments": 0
+   "views": 1373,
+   "likes": 14,
+   "comments": 1
   },
   {
    "id": "9gy0NkuZW9c",
@@ -29,7 +29,7 @@
    "published": "2026-12-29T22:05:11Z",
    "thumb": "https://i.ytimg.com/vi/9gy0NkuZW9c/mqdefault.jpg",
    "duration": "PT55S",
-   "views": 1254,
+   "views": 1255,
    "likes": 15,
    "comments": 1
   },
@@ -159,7 +159,7 @@
    "published": "2026-12-14T20:00:18Z",
    "thumb": "https://i.ytimg.com/vi/7lGDHWRzPFE/mqdefault.jpg",
    "duration": "PT57S",
-   "views": 276,
+   "views": 277,
    "likes": 3,
    "comments": 0
   },
@@ -249,7 +249,7 @@
    "published": "2026-12-05T20:00:22Z",
    "thumb": "https://i.ytimg.com/vi/O-XvAbLesvs/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 1122,
+   "views": 1124,
    "likes": 15,
    "comments": 0
   },
@@ -369,7 +369,7 @@
    "published": "2026-11-20T20:00:32Z",
    "thumb": "https://i.ytimg.com/vi/KonI42udue8/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 942,
+   "views": 943,
    "likes": 40,
    "comments": 0
   },
