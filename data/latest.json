@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29T23:24:52.220Z",
+ "updated": "2026-12-30T03:41:29.617Z",
  "channel": {
   "title": "Axidently",
   "handle": "@axidently",
   "url": "https://www.youtube.com/channel/UC6nhwZHGF1mn0Xar1Lgg6hQ",
-  "subscribers": 22
+  "subscribers": 21
  },
  "totals": {
-  "views": 28203,
-  "likes": 509,
-  "comments": 16,
+  "views": 28706,
+  "likes": 508,
+  "comments": 17,
   "videos": 40
  },
  "videos": [
@@ -19,9 +19,9 @@
    "published": "2026-12-29T22:05:11Z",
    "thumb": "https://i.ytimg.com/vi/9gy0NkuZW9c/mqdefault.jpg",
    "duration": "PT55S",
-   "views": 739,
-   "likes": 17,
-   "comments": 0
+   "views": 1237,
+   "likes": 16,
+   "comments": 1
   },
   {
    "id": "dWurw55V3pk",
@@ -29,7 +29,7 @@
    "published": "2026-12-29T06:59:12Z",
    "thumb": "https://i.ytimg.com/vi/dWurw55V3pk/mqdefault.jpg",
    "duration": "PT36S",
-   "views": 1235,
+   "views": 1239,
    "likes": 3,
    "comments": 1
   },
@@ -99,7 +99,7 @@
    "published": "2026-12-19T20:00:02Z",
    "thumb": "https://i.ytimg.com/vi/Wl5vug4lgoU/mqdefault.jpg",
    "duration": "PT1M1S",
-   "views": 206,
+   "views": 207,
    "likes": 3,
    "comments": 0
   },
