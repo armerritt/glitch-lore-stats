@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:37:21.517Z",
+ "updated": "2026-12-31T07:51:13.634Z",
  "channel": {
   "title": "Axidently",
   "handle": "@axidently",
@@ -7,19 +7,29 @@
   "subscribers": 22
  },
  "totals": {
-  "views": 30119,
-  "likes": 521,
+  "views": 30975,
+  "likes": 531,
   "comments": 18,
-  "videos": 41
+  "videos": 42
  },
  "videos": [
+  {
+   "id": "TeHcf78A0Zw",
+   "title": "Nobody Yell Surprise",
+   "published": "2026-12-31T04:46:29Z",
+   "thumb": "https://i.ytimg.com/vi/TeHcf78A0Zw/mqdefault.jpg",
+   "duration": "PT38S",
+   "views": 837,
+   "likes": 10,
+   "comments": 0
+  },
   {
    "id": "hPmTE_3ApaA",
    "title": "I Yelled ROPE. He Dropped SOAP.",
    "published": "2026-12-30T05:45:33Z",
    "thumb": "https://i.ytimg.com/vi/hPmTE_3ApaA/mqdefault.jpg",
    "duration": "PT33S",
-   "views": 1381,
+   "views": 1396,
    "likes": 14,
    "comments": 1
   },
@@ -59,7 +69,7 @@
    "published": "2026-12-27T07:13:14Z",
    "thumb": "https://i.ytimg.com/vi/3LXBTG1EDPs/mqdefault.jpg",
    "duration": "PT50S",
-   "views": 1170,
+   "views": 1171,
    "likes": 18,
    "comments": 6
   },
@@ -109,7 +119,7 @@
    "published": "2026-12-19T20:00:02Z",
    "thumb": "https://i.ytimg.com/vi/Wl5vug4lgoU/mqdefault.jpg",
    "duration": "PT1M1S",
-   "views": 207,
+   "views": 208,
    "likes": 3,
    "comments": 0
   },
@@ -259,7 +269,7 @@
    "published": "2026-12-04T20:00:40Z",
    "thumb": "https://i.ytimg.com/vi/IEe7yGHQqac/mqdefault.jpg",
    "duration": "PT1M1S",
-   "views": 1149,
+   "views": 1151,
    "likes": 24,
    "comments": 1
   },
