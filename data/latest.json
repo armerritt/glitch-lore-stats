@@ -1,26 +1,106 @@
 {
- "updated": "2027-01-02T00:34:31.653Z",
+ "updated": "2027-01-02T06:59:22.627Z",
  "channel": {
   "title": "Axidently",
   "handle": "@axidently",
   "url": "https://www.youtube.com/channel/UC6nhwZHGF1mn0Xar1Lgg6hQ",
-  "subscribers": 33
+  "subscribers": 37
  },
  "totals": {
-  "views": 40786,
-  "likes": 605,
-  "comments": 23,
-  "videos": 50
+  "views": 48458,
+  "likes": 708,
+  "comments": 24,
+  "videos": 58
  },
  "videos": [
+  {
+   "id": "5q0aE7VQQfA",
+   "title": "Your Nether Portal Is Guessing Where You Come Out",
+   "published": "2027-01-02T04:13:01Z",
+   "thumb": "https://i.ytimg.com/vi/5q0aE7VQQfA/mqdefault.jpg",
+   "duration": "PT39S",
+   "views": 761,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "id": "-RlMDygqdM0",
+   "title": "If You Want a Bridge, First You Need a Hole in the Sea",
+   "published": "2027-01-02T04:12:27Z",
+   "thumb": "https://i.ytimg.com/vi/-RlMDygqdM0/mqdefault.jpg",
+   "duration": "PT35S",
+   "views": 915,
+   "likes": 15,
+   "comments": 0
+  },
+  {
+   "id": "k9pB7r3aQ9Q",
+   "title": "Minecraft Is Hiding Diamonds From You",
+   "published": "2027-01-02T04:11:54Z",
+   "thumb": "https://i.ytimg.com/vi/k9pB7r3aQ9Q/mqdefault.jpg",
+   "duration": "PT38S",
+   "views": 1079,
+   "likes": 10,
+   "comments": 0
+  },
+  {
+   "id": "vQkej5P8obU",
+   "title": "If You Build a City on a Raft, Every House Tips It Over",
+   "published": "2027-01-02T04:11:21Z",
+   "thumb": "https://i.ytimg.com/vi/vQkej5P8obU/mqdefault.jpg",
+   "duration": "PT41S",
+   "views": 935,
+   "likes": 11,
+   "comments": 0
+  },
+  {
+   "id": "RBMyFS0ndHA",
+   "title": "Steal a Villager's Bed, and You Steal Their Vote",
+   "published": "2027-01-02T04:10:24Z",
+   "thumb": "https://i.ytimg.com/vi/RBMyFS0ndHA/mqdefault.jpg",
+   "duration": "PT40S",
+   "views": 927,
+   "likes": 16,
+   "comments": 0
+  },
+  {
+   "id": "ydvZYP5bJcU",
+   "title": "If You Put a Tunnel in the Sea, It Pops Up Like a Cork",
+   "published": "2027-01-02T04:09:50Z",
+   "thumb": "https://i.ytimg.com/vi/ydvZYP5bJcU/mqdefault.jpg",
+   "duration": "PT41S",
+   "views": 906,
+   "likes": 18,
+   "comments": 0
+  },
+  {
+   "id": "KjAw9vtfVbw",
+   "title": "Minecraft Monsters Wait for You to Leave",
+   "published": "2027-01-02T04:09:17Z",
+   "thumb": "https://i.ytimg.com/vi/KjAw9vtfVbw/mqdefault.jpg",
+   "duration": "PT44S",
+   "views": 755,
+   "likes": 15,
+   "comments": 1
+  },
+  {
+   "id": "F_wvZcpgurM",
+   "title": "If You Build a Castle Out of Wood, You Built a Campfire",
+   "published": "2027-01-02T04:08:18Z",
+   "thumb": "https://i.ytimg.com/vi/F_wvZcpgurM/mqdefault.jpg",
+   "duration": "PT37S",
+   "views": 896,
+   "likes": 10,
+   "comments": 0
+  },
   {
    "id": "L_q4LY3oRqU",
    "title": "Still Not Hungry",
    "published": "2027-01-01T19:10:47Z",
    "thumb": "https://i.ytimg.com/vi/L_q4LY3oRqU/mqdefault.jpg",
    "duration": "PT16S",
-   "views": 1186,
-   "likes": 14,
+   "views": 1198,
+   "likes": 13,
    "comments": 0
   },
   {
@@ -29,7 +109,7 @@
    "published": "2027-01-01T10:02:19Z",
    "thumb": "https://i.ytimg.com/vi/sfT5E8mAd3s/mqdefault.jpg",
    "duration": "PT41S",
-   "views": 1121,
+   "views": 1133,
    "likes": 10,
    "comments": 0
   },
@@ -39,7 +119,7 @@
    "published": "2027-01-01T05:20:04Z",
    "thumb": "https://i.ytimg.com/vi/LekoVqfV4H4/mqdefault.jpg",
    "duration": "PT41S",
-   "views": 1326,
+   "views": 1327,
    "likes": 8,
    "comments": 2
   },
@@ -50,7 +130,7 @@
    "thumb": "https://i.ytimg.com/vi/KR4_Ynoz85g/mqdefault.jpg",
    "duration": "PT18S",
    "views": 1138,
-   "likes": 7,
+   "likes": 9,
    "comments": 0
   },
   {
@@ -59,7 +139,7 @@
    "published": "2026-12-31T22:57:37Z",
    "thumb": "https://i.ytimg.com/vi/eeI8GHKBxQA/mqdefault.jpg",
    "duration": "PT11S",
-   "views": 1162,
+   "views": 1167,
    "likes": 9,
    "comments": 0
   },
@@ -69,7 +149,7 @@
    "published": "2026-12-31T20:00:20Z",
    "thumb": "https://i.ytimg.com/vi/bQQEl1K9ZfE/mqdefault.jpg",
    "duration": "PT30S",
-   "views": 1271,
+   "views": 1274,
    "likes": 14,
    "comments": 0
   },
@@ -79,7 +159,7 @@
    "published": "2026-12-31T15:42:42Z",
    "thumb": "https://i.ytimg.com/vi/GM-fZBpvRX0/mqdefault.jpg",
    "duration": "PT12S",
-   "views": 1205,
+   "views": 1207,
    "likes": 7,
    "comments": 0
   },
@@ -89,8 +169,8 @@
    "published": "2026-12-31T15:25:27Z",
    "thumb": "https://i.ytimg.com/vi/eNzna_Ihans/mqdefault.jpg",
    "duration": "PT9M30S",
-   "views": 769,
-   "likes": 8,
+   "views": 1225,
+   "likes": 9,
    "comments": 3
   },
   {
@@ -119,7 +199,7 @@
    "published": "2026-12-29T22:05:11Z",
    "thumb": "https://i.ytimg.com/vi/9gy0NkuZW9c/mqdefault.jpg",
    "duration": "PT55S",
-   "views": 1263,
+   "views": 1265,
    "likes": 15,
    "comments": 1
   },
@@ -149,7 +229,7 @@
    "published": "2026-12-27T07:13:14Z",
    "thumb": "https://i.ytimg.com/vi/3LXBTG1EDPs/mqdefault.jpg",
    "duration": "PT50S",
-   "views": 1174,
+   "views": 1177,
    "likes": 18,
    "comments": 6
   },
@@ -319,7 +399,7 @@
    "published": "2026-12-07T20:00:05Z",
    "thumb": "https://i.ytimg.com/vi/dKNshjsCpt8/mqdefault.jpg",
    "duration": "PT52S",
-   "views": 249,
+   "views": 250,
    "likes": 2,
    "comments": 0
   },
@@ -429,7 +509,7 @@
    "published": "2026-11-26T20:00:16Z",
    "thumb": "https://i.ytimg.com/vi/YTKdDwNQBMM/mqdefault.jpg",
    "duration": "PT59S",
-   "views": 196,
+   "views": 197,
    "likes": 3,
    "comments": 0
   },
